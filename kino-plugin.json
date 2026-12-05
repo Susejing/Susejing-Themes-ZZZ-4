@@ -1,7 +1,7 @@
 {
   "id": "susejing-themes-zzz-4",
   "name": "Susejing ZZZ Part 4",
-  "version": "1.3.1",
+  "version": "1.4.0",
   "apiVersion": 26,
   "entry": "plugin.js",
   "icon": "icon.png",
@@ -9,15 +9,430 @@
   "author": "Susejing",
   "homepage": "https://github.com/Susejing/Susejing-Themes-ZZZ-4",
   "hosts": [],
-  "categories": ["themes"],
+  "categories": [
+    "themes"
+  ],
   "appThemes": [
-    {"id": "zzz-anby-heart", "name": {"es": "ZZZ • Anby Heart", "en": "ZZZ • Anby Heart"}, "colors": {"accent": "#4D7C0F", "onAccent": "#F7FEE7", "background": "#060A04", "surface": "#0E140A", "surfaceHigh": "#161C10", "railPanel": "#080C06", "textPrimary": "#F7FEE7", "textSecondary": "#A3E635", "focus": "#65A30D", "onFocus": "#0A1400", "outline": "#3F6212", "border": "#4D7C0F"}, "background": {"image": {"asset": "anby-heart", "fit": "top", "dim": 0.52}}, "shape": {"cardRadius": 12, "buttonRadius": 14, "heroRadius": 16}, "style": {"gloss": 0.30}, "layout": {"hero": "framed", "rail": "floating"}, "assets": [{"id": "anby-heart", "path": "anby-heart.webp", "sha256": "22c665f3764c849e8d0aa483ed5e70f145c041417a1a313ae13167b831bce82a", "bytes": 98136}], "adjustable": {"background": true}},
-    {"id": "zzz-anby-low", "name": {"es": "ZZZ • Anby Low", "en": "ZZZ • Anby Low"}, "colors": {"accent": "#4D7C0F", "onAccent": "#F7FEE7", "background": "#060A04", "surface": "#0E140A", "surfaceHigh": "#161C10", "railPanel": "#080C06", "textPrimary": "#F7FEE7", "textSecondary": "#A3E635", "focus": "#65A30D", "onFocus": "#0A1400", "outline": "#3F6212", "border": "#4D7C0F"}, "background": {"image": {"asset": "anby-low", "fit": "top", "dim": 0.53}}, "shape": {"cardRadius": 12, "buttonRadius": 14, "heroRadius": 16}, "style": {"gloss": 0.30}, "layout": {"hero": "framed", "rail": "floating"}, "assets": [{"id": "anby-low", "path": "anby-low.webp", "sha256": "49653203e0aba3edbfcdedb9c34456071abe799bb8933c3def66425cac11e325", "bytes": 109122}], "adjustable": {"background": true}},
-    {"id": "zzz-belle-birthday", "name": {"es": "ZZZ • Belle Birthday", "en": "ZZZ • Belle Birthday"}, "colors": {"accent": "#BE185D", "onAccent": "#FDF2F8", "background": "#0C060A", "surface": "#160C14", "surfaceHigh": "#22141C", "railPanel": "#0E080C", "textPrimary": "#FCE7F3", "textSecondary": "#F9A8D4", "focus": "#DB2777", "onFocus": "#1A0A12", "outline": "#9D174D", "border": "#BE185D"}, "background": {"image": {"asset": "belle-birthday", "fit": "top", "dim": 0.52}}, "shape": {"cardRadius": 12, "buttonRadius": 14, "heroRadius": 16}, "style": {"gloss": 0.30}, "layout": {"hero": "framed", "rail": "floating"}, "assets": [{"id": "belle-birthday", "path": "belle-birthday.webp", "sha256": "cf694617b5d413b9912888996d62c6524434db26ed27c54beca2287aabf6e22a", "bytes": 90170}], "adjustable": {"background": true}},
-    {"id": "zzz-belle-kitchen", "name": {"es": "ZZZ • Belle Kitchen", "en": "ZZZ • Belle Kitchen"}, "colors": {"accent": "#BE185D", "onAccent": "#FDF2F8", "background": "#0C060A", "surface": "#160C14", "surfaceHigh": "#22141C", "railPanel": "#0E080C", "textPrimary": "#FCE7F3", "textSecondary": "#F9A8D4", "focus": "#DB2777", "onFocus": "#1A0A12", "outline": "#9D174D", "border": "#BE185D"}, "background": {"image": {"asset": "belle-kitchen", "fit": "top", "dim": 0.51}}, "shape": {"cardRadius": 12, "buttonRadius": 14, "heroRadius": 16}, "style": {"gloss": 0.30}, "layout": {"hero": "framed", "rail": "floating"}, "assets": [{"id": "belle-kitchen", "path": "belle-kitchen.webp", "sha256": "148c92ab7e651722ec814fe949fa08ec24d9e6bdcdf95960823aca91f23b6b22", "bytes": 74434}], "adjustable": {"background": true}},
-    {"id": "zzz-belle-laugh", "name": {"es": "ZZZ • Belle Laugh", "en": "ZZZ • Belle Laugh"}, "colors": {"accent": "#BE185D", "onAccent": "#FDF2F8", "background": "#0C060A", "surface": "#160C14", "surfaceHigh": "#22141C", "railPanel": "#0E080C", "textPrimary": "#FCE7F3", "textSecondary": "#F9A8D4", "focus": "#DB2777", "onFocus": "#1A0A12", "outline": "#9D174D", "border": "#BE185D"}, "background": {"image": {"asset": "belle-laugh", "fit": "top", "dim": 0.52}}, "shape": {"cardRadius": 12, "buttonRadius": 14, "heroRadius": 16}, "style": {"gloss": 0.30}, "layout": {"hero": "framed", "rail": "floating"}, "assets": [{"id": "belle-laugh", "path": "belle-laugh.webp", "sha256": "a4f3e4ca7082ac279ca9f3544be4edc010dfb6484994c9d7832f842c05aefaf6", "bytes": 87230}], "adjustable": {"background": true}},
-    {"id": "zzz-cheerleader", "name": {"es": "ZZZ • Cheerleader", "en": "ZZZ • Cheerleader"}, "colors": {"accent": "#C2410C", "onAccent": "#FFF7ED", "background": "#0A0604", "surface": "#140E0A", "surfaceHigh": "#1E1610", "railPanel": "#0C0806", "textPrimary": "#FFF7ED", "textSecondary": "#FDBA74", "focus": "#EA580C", "onFocus": "#1A0A00", "outline": "#9A3412", "border": "#C2410C"}, "background": {"image": {"asset": "cheerleader-reach", "fit": "top", "dim": 0.53}}, "shape": {"cardRadius": 12, "buttonRadius": 14, "heroRadius": 16}, "style": {"gloss": 0.30}, "layout": {"hero": "framed", "rail": "floating"}, "assets": [{"id": "cheerleader-reach", "path": "cheerleader-reach.webp", "sha256": "db3e2b0eb079f36a627f07251e656a29604a1a74e9e8c1d0434a770ade35ca57", "bytes": 91588}], "adjustable": {"background": true}},
-    {"id": "zzz-jane-leather", "name": {"es": "ZZZ • Jane Leather", "en": "ZZZ • Jane Leather"}, "colors": {"accent": "#C2410C", "onAccent": "#FFF7ED", "background": "#0A0604", "surface": "#140E0A", "surfaceHigh": "#1E1610", "railPanel": "#0C0806", "textPrimary": "#FFF7ED", "textSecondary": "#FDBA74", "focus": "#EA580C", "onFocus": "#1A0A00", "outline": "#9A3412", "border": "#C2410C"}, "background": {"image": {"asset": "jane-leather", "fit": "top", "dim": 0.54}}, "shape": {"cardRadius": 12, "buttonRadius": 14, "heroRadius": 16}, "style": {"gloss": 0.30}, "layout": {"hero": "framed", "rail": "floating"}, "assets": [{"id": "jane-leather", "path": "jane-leather.webp", "sha256": "e0224f16f05d2acbb72ae8858e40258ebca9d90ef898b8c101570c59eca67f54", "bytes": 105788}], "adjustable": {"background": true}},
-    {"id": "zzz-pink-room", "name": {"es": "ZZZ • Pink Room", "en": "ZZZ • Pink Room"}, "colors": {"accent": "#BE185D", "onAccent": "#FDF2F8", "background": "#0C060A", "surface": "#160C14", "surfaceHigh": "#22141C", "railPanel": "#0E080C", "textPrimary": "#FCE7F3", "textSecondary": "#F9A8D4", "focus": "#DB2777", "onFocus": "#1A0A12", "outline": "#9D174D", "border": "#BE185D"}, "background": {"image": {"asset": "pink-room", "fit": "top", "dim": 0.53}}, "shape": {"cardRadius": 12, "buttonRadius": 14, "heroRadius": 16}, "style": {"gloss": 0.30}, "layout": {"hero": "framed", "rail": "floating"}, "assets": [{"id": "pink-room", "path": "pink-room.webp", "sha256": "f1bf64606fbd48f2a36a9655a18edf36046809f06b36ff315d9b2105db4f4b46", "bytes": 111756}], "adjustable": {"background": true}}
-  ]
+    {
+      "id": "zzz-anby-heart",
+      "name": {
+        "es": "ZZZ • Anby Heart",
+        "en": "ZZZ • Anby Heart"
+      },
+      "colors": {
+        "accent": "#4D7C0F",
+        "onAccent": "#F7FEE7",
+        "background": "#060A04",
+        "surface": "#0E140A",
+        "surfaceHigh": "#161C10",
+        "railPanel": "#080C06",
+        "textPrimary": "#F7FEE7",
+        "textSecondary": "#A3E635",
+        "focus": "#65A30D",
+        "onFocus": "#0A1400",
+        "outline": "#3F6212",
+        "border": "#4D7C0F"
+      },
+      "background": {
+        "image": {
+          "asset": "anby-heart",
+          "fit": "top",
+          "dim": 0.52
+        }
+      },
+      "shape": {
+        "cardRadius": 12,
+        "buttonRadius": 14,
+        "heroRadius": 16
+      },
+      "style": {
+        "gloss": 0.3
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "assets": [
+        {
+          "id": "anby-heart",
+          "path": "anby-heart.webp",
+          "sha256": "22c665f3764c849e8d0aa483ed5e70f145c041417a1a313ae13167b831bce82a",
+          "bytes": 98136
+        }
+      ],
+      "adjustable": {
+        "background": true
+      }
+    },
+    {
+      "id": "zzz-anby-low",
+      "name": {
+        "es": "ZZZ • Anby Low",
+        "en": "ZZZ • Anby Low"
+      },
+      "colors": {
+        "accent": "#4D7C0F",
+        "onAccent": "#F7FEE7",
+        "background": "#060A04",
+        "surface": "#0E140A",
+        "surfaceHigh": "#161C10",
+        "railPanel": "#080C06",
+        "textPrimary": "#F7FEE7",
+        "textSecondary": "#A3E635",
+        "focus": "#65A30D",
+        "onFocus": "#0A1400",
+        "outline": "#3F6212",
+        "border": "#4D7C0F"
+      },
+      "background": {
+        "image": {
+          "asset": "anby-low",
+          "fit": "top",
+          "dim": 0.53
+        }
+      },
+      "shape": {
+        "cardRadius": 12,
+        "buttonRadius": 14,
+        "heroRadius": 16
+      },
+      "style": {
+        "gloss": 0.3
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "assets": [
+        {
+          "id": "anby-low",
+          "path": "anby-low.webp",
+          "sha256": "49653203e0aba3edbfcdedb9c34456071abe799bb8933c3def66425cac11e325",
+          "bytes": 109122
+        }
+      ],
+      "adjustable": {
+        "background": true
+      }
+    },
+    {
+      "id": "zzz-belle-birthday",
+      "name": {
+        "es": "ZZZ • Belle Birthday",
+        "en": "ZZZ • Belle Birthday"
+      },
+      "colors": {
+        "accent": "#BE185D",
+        "onAccent": "#FDF2F8",
+        "background": "#0C060A",
+        "surface": "#160C14",
+        "surfaceHigh": "#22141C",
+        "railPanel": "#0E080C",
+        "textPrimary": "#FCE7F3",
+        "textSecondary": "#F9A8D4",
+        "focus": "#DB2777",
+        "onFocus": "#1A0A12",
+        "outline": "#9D174D",
+        "border": "#BE185D"
+      },
+      "background": {
+        "image": {
+          "asset": "belle-birthday",
+          "fit": "top",
+          "dim": 0.52
+        }
+      },
+      "shape": {
+        "cardRadius": 12,
+        "buttonRadius": 14,
+        "heroRadius": 16
+      },
+      "style": {
+        "gloss": 0.3
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "assets": [
+        {
+          "id": "belle-birthday",
+          "path": "belle-birthday.webp",
+          "sha256": "cf694617b5d413b9912888996d62c6524434db26ed27c54beca2287aabf6e22a",
+          "bytes": 90170
+        }
+      ],
+      "adjustable": {
+        "background": true
+      }
+    },
+    {
+      "id": "zzz-belle-kitchen",
+      "name": {
+        "es": "ZZZ • Belle Kitchen",
+        "en": "ZZZ • Belle Kitchen"
+      },
+      "colors": {
+        "accent": "#BE185D",
+        "onAccent": "#FDF2F8",
+        "background": "#0C060A",
+        "surface": "#160C14",
+        "surfaceHigh": "#22141C",
+        "railPanel": "#0E080C",
+        "textPrimary": "#FCE7F3",
+        "textSecondary": "#F9A8D4",
+        "focus": "#DB2777",
+        "onFocus": "#1A0A12",
+        "outline": "#9D174D",
+        "border": "#BE185D"
+      },
+      "background": {
+        "image": {
+          "asset": "belle-kitchen",
+          "fit": "top",
+          "dim": 0.51
+        }
+      },
+      "shape": {
+        "cardRadius": 12,
+        "buttonRadius": 14,
+        "heroRadius": 16
+      },
+      "style": {
+        "gloss": 0.3
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "assets": [
+        {
+          "id": "belle-kitchen",
+          "path": "belle-kitchen.webp",
+          "sha256": "148c92ab7e651722ec814fe949fa08ec24d9e6bdcdf95960823aca91f23b6b22",
+          "bytes": 74434
+        }
+      ],
+      "adjustable": {
+        "background": true
+      }
+    },
+    {
+      "id": "zzz-belle-laugh",
+      "name": {
+        "es": "ZZZ • Belle Laugh",
+        "en": "ZZZ • Belle Laugh"
+      },
+      "colors": {
+        "accent": "#BE185D",
+        "onAccent": "#FDF2F8",
+        "background": "#0C060A",
+        "surface": "#160C14",
+        "surfaceHigh": "#22141C",
+        "railPanel": "#0E080C",
+        "textPrimary": "#FCE7F3",
+        "textSecondary": "#F9A8D4",
+        "focus": "#DB2777",
+        "onFocus": "#1A0A12",
+        "outline": "#9D174D",
+        "border": "#BE185D"
+      },
+      "background": {
+        "image": {
+          "asset": "belle-laugh",
+          "fit": "top",
+          "dim": 0.52
+        }
+      },
+      "shape": {
+        "cardRadius": 12,
+        "buttonRadius": 14,
+        "heroRadius": 16
+      },
+      "style": {
+        "gloss": 0.3
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "assets": [
+        {
+          "id": "belle-laugh",
+          "path": "belle-laugh.webp",
+          "sha256": "a4f3e4ca7082ac279ca9f3544be4edc010dfb6484994c9d7832f842c05aefaf6",
+          "bytes": 87230
+        }
+      ],
+      "adjustable": {
+        "background": true
+      }
+    },
+    {
+      "id": "zzz-cheerleader",
+      "name": {
+        "es": "ZZZ • Cheerleader",
+        "en": "ZZZ • Cheerleader"
+      },
+      "colors": {
+        "accent": "#C2410C",
+        "onAccent": "#FFF7ED",
+        "background": "#0A0604",
+        "surface": "#140E0A",
+        "surfaceHigh": "#1E1610",
+        "railPanel": "#0C0806",
+        "textPrimary": "#FFF7ED",
+        "textSecondary": "#FDBA74",
+        "focus": "#EA580C",
+        "onFocus": "#1A0A00",
+        "outline": "#9A3412",
+        "border": "#C2410C"
+      },
+      "background": {
+        "image": {
+          "asset": "cheerleader-reach",
+          "fit": "top",
+          "dim": 0.53
+        }
+      },
+      "shape": {
+        "cardRadius": 12,
+        "buttonRadius": 14,
+        "heroRadius": 16
+      },
+      "style": {
+        "gloss": 0.3
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "assets": [
+        {
+          "id": "cheerleader-reach",
+          "path": "cheerleader-reach.webp",
+          "sha256": "db3e2b0eb079f36a627f07251e656a29604a1a74e9e8c1d0434a770ade35ca57",
+          "bytes": 91588
+        }
+      ],
+      "adjustable": {
+        "background": true
+      }
+    },
+    {
+      "id": "zzz-jane-leather",
+      "name": {
+        "es": "ZZZ • Jane Leather",
+        "en": "ZZZ • Jane Leather"
+      },
+      "colors": {
+        "accent": "#C2410C",
+        "onAccent": "#FFF7ED",
+        "background": "#0A0604",
+        "surface": "#140E0A",
+        "surfaceHigh": "#1E1610",
+        "railPanel": "#0C0806",
+        "textPrimary": "#FFF7ED",
+        "textSecondary": "#FDBA74",
+        "focus": "#EA580C",
+        "onFocus": "#1A0A00",
+        "outline": "#9A3412",
+        "border": "#C2410C"
+      },
+      "background": {
+        "image": {
+          "asset": "jane-leather",
+          "fit": "top",
+          "dim": 0.54
+        }
+      },
+      "shape": {
+        "cardRadius": 12,
+        "buttonRadius": 14,
+        "heroRadius": 16
+      },
+      "style": {
+        "gloss": 0.3
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "assets": [
+        {
+          "id": "jane-leather",
+          "path": "jane-leather.webp",
+          "sha256": "e0224f16f05d2acbb72ae8858e40258ebca9d90ef898b8c101570c59eca67f54",
+          "bytes": 105788
+        }
+      ],
+      "adjustable": {
+        "background": true
+      }
+    },
+    {
+      "id": "zzz-pink-room",
+      "name": {
+        "es": "ZZZ • Pink Room",
+        "en": "ZZZ • Pink Room"
+      },
+      "colors": {
+        "accent": "#BE185D",
+        "onAccent": "#FDF2F8",
+        "background": "#0C060A",
+        "surface": "#160C14",
+        "surfaceHigh": "#22141C",
+        "railPanel": "#0E080C",
+        "textPrimary": "#FCE7F3",
+        "textSecondary": "#F9A8D4",
+        "focus": "#DB2777",
+        "onFocus": "#1A0A12",
+        "outline": "#9D174D",
+        "border": "#BE185D"
+      },
+      "background": {
+        "image": {
+          "asset": "pink-room",
+          "fit": "top",
+          "dim": 0.53
+        }
+      },
+      "shape": {
+        "cardRadius": 12,
+        "buttonRadius": 14,
+        "heroRadius": 16
+      },
+      "style": {
+        "gloss": 0.3
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "assets": [
+        {
+          "id": "pink-room",
+          "path": "pink-room.webp",
+          "sha256": "f1bf64606fbd48f2a36a9655a18edf36046809f06b36ff315d9b2105db4f4b46",
+          "bytes": 111756
+        }
+      ],
+      "adjustable": {
+        "background": true
+      }
+    }
+  ],
+  "capabilities": [
+    "screen"
+  ],
+  "screen": {
+    "label": "Susejing ZZZ Part 4",
+    "labelEn": "Susejing ZZZ Part 4",
+    "icon": "palette",
+    "menuOpens": "screen",
+    "opensFrom": [
+      "menu",
+      "settings"
+    ]
+  }
 }
